@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-02-08",
+  "minimax": {
+    "tts": {
+      "success": false,
+      "data": null
+    },
+    "video_generation": {
+      "success": false,
+      "data": null
+    }
+  },
+  "zhipu": {
+    "chat": {
+      "success": true,
+      "data": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "你好！作为一名虚拟助手，我并不具备实际的人类身份，但我可以提供关于视频剪辑和内容分析的专业信息。在视频剪辑方面，我可以帮助你理解剪辑技巧、编辑软件的使用、叙事结构以及如何提升视频质量。在内容分析方面，我可以提供关于数据分析、内容策略、受众研究和市场趋势等方面的知识。如果你有关于这些领域的具体问题或需要建议，我会尽我所能提供帮助。",
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1770529180,
+        "id": "2026020813393888c1400f5f29433e",
+        "model": "glm-4-flash",
+        "object": "chat.completion",
+        "request_id": "2026020813393888c1400f5f29433e",
+        "usage": {
+          "completion_tokens": 88,
+          "prompt_tokens": 24,
+          "total_tokens": 112
+        }
+      }
+    },
+    "analysis": {
+      "success": true,
+      "data": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "```json\n{\n  \"mood\": \"nostalgic\",\n  \"highlights\": [\"vintage camera effects\", \"memorable locations\", \"personal storytelling\"],\n  \"score\": 7,\n  \"description\": \"A nostalgic video highlighting a series of cherished moments and places, with a vintage camera aesthetic.\",\n  \"best_segment\": \"0.0-5.0\"\n}\n```",
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1770529185,
+        "id": "20260208133943d82024908c8c4e52",
+        "model": "glm-4-flash",
+        "object": "chat.completion",
+        "request_id": "20260208133943d82024908c8c4e52",
+        "usage": {
+          "completion_tokens": 82,
+          "prompt_tokens": 195,
+          "total_tokens": 277
+        }
+      }
+    }
+  }
+}

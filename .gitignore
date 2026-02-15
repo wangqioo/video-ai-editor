@@ -1,0 +1,47 @@
+# 环境变量
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 输出文件
+output/
+outputs/
+*.log
+logs/
+
+# 临时文件
+temp/
+tmp/
+*.tmp
+
+# 视频文件（避免提交大文件）
+*.mp4
+*.mov
+*.avi
+*.mkv
+videos/*.mp4
+videos/*.mov
+videos/*.avi
+videos/*.mkv
+
+# 音频文件
+*.mp3
+*.wav
+*.m4a
+
+# 音乐库
+music/*.mp3
